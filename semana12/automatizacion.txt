@@ -1,0 +1,3 @@
+Evento que activa la automatización: una nueva causa es registrada en la plataforma.
+Mensaje que se envía: "Nueva causa creada en la plataforma Petición en 3 Clics".
+Información que no debe enviarse por seguridad: cédulas, teléfonos, direcciones, comentarios sensibles o cualquier dato personal innecesario.

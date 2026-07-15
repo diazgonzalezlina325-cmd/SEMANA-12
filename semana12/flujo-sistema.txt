@@ -1,0 +1,6 @@
+1. Un ciudadano crea una causa en la plataforma.
+2. La causa queda registrada en la base de datos del sistema.
+3. Otros ciudadanos pueden revisar la causa y registrar su apoyo.
+4. El sistema cuenta los apoyos recibidos para medir el interés comunitario.
+5. Cuando la causa alcanza el número de apoyos requerido, el sistema genera un documento PDF.
+6. El documento PDF se puede compartir o presentar ante las autoridades correspondientes.
